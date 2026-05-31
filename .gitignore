@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+student_teacher_db/
+.vscode/
+Thumbs.db
+.DS_Store
